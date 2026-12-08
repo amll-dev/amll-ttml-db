@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:tts="http://www.w3.org/ns/ttml#styling" xmlns:amll="http://www.example.com/ns/amll" xmlns:itunes="http://music.apple.com/lyric-ttml-internal"
+    xml:lang="zh-Hans"
+    itunes:timing="Word">
+  <head>
+    <metadata>
+      <ttm:agent type="person" xml:id="v1"><ttm:name type="full">洛天依Official / DELA</ttm:name></ttm:agent>
+      <amll:meta key="musicName" value="文学少女的“忧郁”"/>
+      <amll:meta key="artists" value="洛天依Official"/>
+      <amll:meta key="artists" value="DELA"/>
+      <amll:meta key="album" value="闪耀"/>
+      <amll:meta key="ncmMusicId" value="2748723651"/>
+      <amll:meta key="qqMusicId" value="002P24su2xH7hQ"/>
+      <amll:meta key="ttmlAuthorGithub" value="163511468"/>
+      <amll:meta key="ttmlAuthorGithubLogin" value="cc1287"/>
+    </metadata>
+    <styling>
+      <style xml:id="base" tts:color="white" tts:fontFamily="sansSerif" tts:fontSize="100%" tts:textAlign="center"/>
+    </styling>
+    <layout>
+      <region xml:id="bottom" style="base" tts:origin="10% 80%" tts:extent="80% 20%" tts:displayAlign="after" tts:overflow="visible"/>
+    </layout>
+  </head>
+  <body region="bottom" dur="00:03:40.000">
+    <div begin="00:00:13.980" end="00:00:17.900">
+      <p begin="00:00:13.980" end="00:00:17.900" ttm:agent="v1" itunes:key="L1">
+        <span begin="00:00:13.980" end="00:00:14.140">和</span>
+        <span begin="00:00:14.140" end="00:00:14.380">星</span>
+        <span begin="00:00:14.380" end="00:00:14.780">星</span>
+        <span begin="00:00:14.780" end="00:00:14.940">月</span>
+        <span begin="00:00:14.940" end="00:00:15.100">亮</span>
+        <span begin="00:00:15.100" end="00:00:15.500">挥</span>
+        <span begin="00:00:15.500" end="00:00:16.060">手</span>
+        <span begin="00:00:16.060" end="00:00:16.460">说</span>
+        <span begin="00:00:16.890" end="00:00:17.900">ByeBye</span>
+      </p>
+    </div>
+    <div begin="00:00:21.480" end="00:00:24.520">
+      <p begin="00:00:21.480" end="00:00:24.520" ttm:agent="v1" itunes:key="L2">
+        <span begin="00:00:21.480" end="00:00:21.880">从</span>
+        <span begin="00:00:21.880" end="00:00:22.040">明</span>
+        <span begin="00:00:22.040" end="00:00:22.280">天</span>
+        <span begin="00:00:22.280" end="00:00:22.440">开</span>
+        <span begin="00:00:22.440" end="00:00:22.760">始</span>
+        <span begin="00:00:22.760" end="00:00:23.160">重</span>
+        <span begin="00:00:23.160" end="00:00:23.720">新</span>
+        <span begin="00:00:23.720" end="00:00:24.040">再</span>
+        <span begin="00:00:24.040" end="00:00:24.360">出</span>
+        <span begin="00:00:24.360" end="00:00:24.520">发</span>
+      </p>
+    </div>
+    <div begin="00:00:29.650" end="00:01:29.380">
+      <p begin="00:00:29.650" end="00:00:33.090" ttm:agent="v1" itunes:key="L3">
+        <span begin="00:00:29.650" end="00:00:29.810">春</span>
+        <span begin="00:00:29.810" end="00:00:30.130">时</span>
+        <span begin="00:00:30.130" end="00:00:30.290">节</span>
+        <span begin="00:00:31.550" end="00:00:31.730">天</span>
+        <span begin="00:00:32.130" end="00:00:32.530">破</span>
+        <span begin="00:00:32.530" end="00:00:33.090">颜</span>
+      </p>
+      <p begin="00:00:33.350" end="00:00:37.110" ttm:agent="v1" itunes:key="L4">
+        <span begin="00:00:33.350" end="00:00:33.590">远</span>
+        <span begin="00:00:33.590" end="00:00:33.990">方</span>
+        <span begin="00:00:33.990" end="00:00:34.150">云</span>
+        <span begin="00:00:34.150" end="00:00:34.550">山</span>
+        <span begin="00:00:34.740" end="00:00:34.870">好</span>
+        <span begin="00:00:34.870" end="00:00:35.190">像</span>
+        <span begin="00:00:35.190" end="00:00:35.670">悔</span>
+        <span begin="00:00:35.670" end="00:00:35.830">意</span>
+        <span begin="00:00:35.830" end="00:00:36.150">层</span>
+        <span begin="00:00:36.330" end="00:00:36.630">层</span>
+        <span begin="00:00:36.630" end="00:00:36.870">叠</span>
+        <span begin="00:00:36.870" end="00:00:37.110">叠</span>
+      </p>
+      <p begin="00:00:37.290" end="00:00:40.710" ttm:agent="v1" itunes:key="L5">
+        <span begin="00:00:37.290" end="00:00:37.450">仲</span>
+        <span begin="00:00:37.450" end="00:00:37.770">夏</span>
+        <span begin="00:00:37.770" end="00:00:38.090">间</span>
+        <span begin="00:00:39.260" end="00:00:39.340">夜</span>
+        <span begin="00:00:39.340" end="00:00:40.230">无</span>
+        <span begin="00:00:40.230" end="00:00:40.710">眠</span>
+      </p>
+      <p begin="00:00:40.820" end="00:00:44.740" ttm:agent="v1" itunes:key="L6">
+        <span begin="00:00:40.820" end="00:00:41.140">弦</span>
+        <span begin="00:00:41.370" end="00:00:41.620">月</span>
+        <span begin="00:00:41.620" end="00:00:41.780">挂</span>
+        <span begin="00:00:41.780" end="00:00:42.100">在</span>
+        <span begin="00:00:42.320" end="00:00:42.580">天</span>
+        <span begin="00:00:42.580" end="00:00:42.820">边</span>
+        <span begin="00:00:42.990" end="00:00:43.220">审</span>
+        <span begin="00:00:43.220" end="00:00:43.460">视</span>
+        <span begin="00:00:43.460" end="00:00:44.020">我</span>
+        <span begin="00:00:44.020" end="00:00:44.180">的</span>
+        <span begin="00:00:44.180" end="00:00:44.420">一</span>
+        <span begin="00:00:44.420" end="00:00:44.740">切</span>
+      </p>
+      <p begin="00:00:45.880" end="00:00:49.560" ttm:agent="v1" itunes:key="L7">
+        <span begin="00:00:45.880" end="00:00:46.040">脚</span>
+        <span begin="00:00:46.040" end="00:00:46.360">下</span>
+        <span begin="00:00:46.360" end="00:00:46.520">的</span>
+        <span begin="00:00:46.520" end="00:00:46.840">世</span>
+        <span begin="00:00:46.840" end="00:00:47.080">界</span>
+        <span begin="00:00:47.080" end="00:00:47.240">塌</span>
+        <span begin="00:00:47.240" end="00:00:47.640">陷</span>
+        <span begin="00:00:47.820" end="00:00:48.040">崩</span>
+        <span begin="00:00:48.040" end="00:00:48.280">溃</span>
+        <span begin="00:00:48.280" end="00:00:49.240">坠</span>
+        <span begin="00:00:49.240" end="00:00:49.560">落</span>
+      </p>
+      <p begin="00:00:49.760" end="00:00:53.220" ttm:agent="v1" itunes:key="L8">
+        <span begin="00:00:49.760" end="00:00:49.920">不</span>
+        <span begin="00:00:49.920" end="00:00:50.160">过</span>
+        <span begin="00:00:50.160" end="00:00:50.400">是</span>
+        <span begin="00:00:50.400" end="00:00:50.560">天</span>
+        <span begin="00:00:50.750" end="00:00:50.880">边</span>
+        <span begin="00:00:51.630" end="00:00:51.700">一</span>
+        <span begin="00:00:51.700" end="00:00:51.780">颗</span>
+        <span begin="00:00:51.780" end="00:00:51.850">流</span>
+        <span begin="00:00:51.850" end="00:00:52.100">星</span>
+        <span begin="00:00:52.100" end="00:00:52.260">划</span>
+        <span begin="00:00:52.840" end="00:00:53.220">过</span>
+      </p>
+      <p begin="00:00:53.490" end="00:00:56.980" ttm:agent="v1" itunes:key="L9">
+        <span begin="00:00:53.490" end="00:00:53.810">纯</span>
+        <span begin="00:00:53.810" end="00:00:53.970">白</span>
+        <span begin="00:00:53.970" end="00:00:54.210">的</span>
+        <span begin="00:00:54.210" end="00:00:54.450">铁</span>
+        <span begin="00:00:54.450" end="00:00:54.690">道</span>
+        <span begin="00:00:54.690" end="00:00:54.850">列</span>
+        <span begin="00:00:54.850" end="00:00:55.090">车</span>
+        <span begin="00:00:55.440" end="00:00:55.570">开</span>
+        <span begin="00:00:55.570" end="00:00:55.810">向</span>
+        <span begin="00:00:55.810" end="00:00:56.850">星</span>
+        <span begin="00:00:56.850" end="00:00:56.980">涯</span>
+      </p>
+      <p begin="00:00:56.980" end="00:00:59.460" ttm:agent="v1" itunes:key="L10">
+        <span begin="00:00:56.980" end="00:00:57.620">能</span>
+        <span begin="00:00:57.620" end="00:00:57.860">不</span>
+        <span begin="00:00:57.860" end="00:00:58.100">能</span>
+        <span begin="00:00:58.100" end="00:00:58.260">带</span>
+        <span begin="00:00:58.260" end="00:00:58.330">我</span>
+        <span begin="00:00:58.500" end="00:00:58.580">出</span>
+        <span begin="00:00:58.790" end="00:00:59.460">发</span>
+      </p>
+      <p begin="00:00:59.730" end="00:01:02.690" ttm:agent="v1" itunes:key="L11">
+        <span begin="00:00:59.730" end="00:00:59.810">黑</span>
+        <span begin="00:01:00.050" end="00:01:00.210">夜</span>
+        <span begin="00:01:00.210" end="00:01:00.450">给</span>
+        <span begin="00:01:00.450" end="00:01:00.690">了</span>
+        <span begin="00:01:00.690" end="00:01:00.850">我</span>
+        <span begin="00:01:00.850" end="00:01:01.250">黑</span>
+        <span begin="00:01:01.250" end="00:01:01.490">色</span>
+        <span begin="00:01:01.880" end="00:01:02.130">的</span>
+        <span begin="00:01:02.130" end="00:01:02.530">眼</span>
+        <span begin="00:01:02.530" end="00:01:02.690">睛</span>
+      </p>
+      <p begin="00:01:03.520" end="00:01:06.480" ttm:agent="v1" itunes:key="L12">
+        <span begin="00:01:03.520" end="00:01:03.680">我</span>
+        <span begin="00:01:03.680" end="00:01:03.840">却</span>
+        <span begin="00:01:04.000" end="00:01:04.240">用</span>
+        <span begin="00:01:04.240" end="00:01:04.320">它</span>
+        <span begin="00:01:04.320" end="00:01:05.040">来</span>
+        <span begin="00:01:05.040" end="00:01:05.600">寻</span>
+        <span begin="00:01:05.600" end="00:01:05.920">找</span>
+        <span begin="00:01:05.920" end="00:01:06.320">星</span>
+        <span begin="00:01:06.320" end="00:01:06.480">星</span>
+      </p>
+      <p begin="00:01:07.240" end="00:01:09.000" ttm:agent="v1" itunes:key="L13">
+        <span begin="00:01:07.240" end="00:01:07.560">闪</span>
+        <span begin="00:01:07.560" end="00:01:07.800">耀</span>
+        <span begin="00:01:07.800" end="00:01:07.880">着</span>
+        <span begin="00:01:08.050" end="00:01:08.120">的</span>
+        <span begin="00:01:08.290" end="00:01:08.360">光</span>
+        <span begin="00:01:08.550" end="00:01:09.000">芒</span>
+      </p>
+      <p begin="00:01:09.270" end="00:01:11.120" ttm:agent="v1" itunes:key="L14">
+        <span begin="00:01:09.270" end="00:01:09.350">不</span>
+        <span begin="00:01:09.350" end="00:01:09.670">是</span>
+        <span begin="00:01:09.670" end="00:01:10.150">希</span>
+        <span begin="00:01:10.150" end="00:01:10.230">望</span>
+        <span begin="00:01:10.230" end="00:01:10.310">而</span>
+        <span begin="00:01:11.010" end="00:01:11.120">是</span>
+      </p>
+      <p begin="00:01:11.120" end="00:01:14.400" ttm:agent="v1" itunes:key="L15">
+        <span begin="00:01:11.120" end="00:01:11.190">无</span>
+        <span begin="00:01:11.980" end="00:01:12.800">数</span>
+        <span begin="00:01:12.800" end="00:01:12.960">个</span>
+        <span begin="00:01:12.960" end="00:01:13.280">世</span>
+        <span begin="00:01:13.280" end="00:01:13.520">界</span>
+        <span begin="00:01:13.520" end="00:01:13.680">的</span>
+        <span begin="00:01:13.680" end="00:01:13.920">残</span>
+        <span begin="00:01:13.920" end="00:01:14.400">像</span>
+      </p>
+      <p begin="00:01:14.890" end="00:01:18.410" ttm:agent="v1" itunes:key="L16">
+        <span begin="00:01:14.890" end="00:01:15.130">面</span>
+        <span begin="00:01:15.130" end="00:01:15.370">朝</span>
+        <span begin="00:01:15.370" end="00:01:15.690">向</span>
+        <span begin="00:01:15.690" end="00:01:15.850">大</span>
+        <span begin="00:01:15.850" end="00:01:16.090">海</span>
+        <span begin="00:01:16.090" end="00:01:16.490">有</span>
+        <span begin="00:01:16.490" end="00:01:16.730">春</span>
+        <span begin="00:01:16.730" end="00:01:17.370">暖</span>
+        <span begin="00:01:17.370" end="00:01:17.690">花</span>
+        <span begin="00:01:17.690" end="00:01:18.410">开</span>
+      </p>
+      <p begin="00:01:18.440" end="00:01:22.280" ttm:agent="v1" itunes:key="L17">
+        <span begin="00:01:18.440" end="00:01:18.920">或</span>
+        <span begin="00:01:18.920" end="00:01:19.240">许</span>
+        <span begin="00:01:19.240" end="00:01:19.400">明</span>
+        <span begin="00:01:19.400" end="00:01:19.640">天</span>
+        <span begin="00:01:19.640" end="00:01:19.960">会</span>
+        <span begin="00:01:19.960" end="00:01:20.040">有</span>
+        <span begin="00:01:20.380" end="00:01:20.600">幸</span>
+        <span begin="00:01:20.600" end="00:01:20.920">福</span>
+        <span begin="00:01:21.170" end="00:01:21.240">到</span>
+        <span begin="00:01:21.650" end="00:01:22.280">来</span>
+      </p>
+      <p begin="00:01:22.560" end="00:01:26.120" ttm:agent="v1" itunes:key="L18">
+        <span begin="00:01:22.560" end="00:01:22.960">不</span>
+        <span begin="00:01:22.960" end="00:01:23.120">再</span>
+        <span begin="00:01:23.540" end="00:01:23.920">悲</span>
+        <span begin="00:01:23.920" end="00:01:24.240">伤</span>
+        <span begin="00:01:24.500" end="00:01:24.840">不</span>
+        <span begin="00:01:24.840" end="00:01:25.320">再</span>
+        <span begin="00:01:25.320" end="00:01:25.800">绝</span>
+        <span begin="00:01:25.980" end="00:01:26.120">望</span>
+      </p>
+      <p begin="00:01:26.260" end="00:01:29.380" ttm:agent="v1" itunes:key="L19">
+        <span begin="00:01:26.260" end="00:01:26.820">随</span>
+        <span begin="00:01:26.820" end="00:01:27.060">风</span>
+        <span begin="00:01:27.060" end="00:01:27.300">飞</span>
+        <span begin="00:01:27.300" end="00:01:27.700">往</span>
+        <span begin="00:01:27.700" end="00:01:28.180">奇</span>
+        <span begin="00:01:28.180" end="00:01:28.740">迹</span>
+        <span begin="00:01:28.740" end="00:01:28.900">的</span>
+        <span begin="00:01:28.900" end="00:01:29.140">方</span>
+        <span begin="00:01:29.140" end="00:01:29.380">向</span>
+      </p>
+    </div>
+    <div begin="00:01:45.900" end="00:03:19.540">
+      <p begin="00:01:45.900" end="00:01:48.620" ttm:agent="v1" itunes:key="L20">
+        <span begin="00:01:45.900" end="00:01:46.140">这</span>
+        <span begin="00:01:46.140" end="00:01:46.300">个</span>
+        <span begin="00:01:46.300" end="00:01:46.460">世</span>
+        <span begin="00:01:46.460" end="00:01:46.700">界</span>
+        <span begin="00:01:47.100" end="00:01:47.180">不</span>
+        <span begin="00:01:47.660" end="00:01:47.730">会</span>
+        <span begin="00:01:47.730" end="00:01:48.220">实</span>
+        <span begin="00:01:48.220" end="00:01:48.620">现</span>
+      </p>
+      <p begin="00:01:49.880" end="00:01:53.160" ttm:agent="v1" itunes:key="L21">
+        <span begin="00:01:49.880" end="00:01:50.120">每</span>
+        <span begin="00:01:50.120" end="00:01:50.360">一</span>
+        <span begin="00:01:50.360" end="00:01:50.600">个</span>
+        <span begin="00:01:50.600" end="00:01:50.920">人</span>
+        <span begin="00:01:50.920" end="00:01:51.080">的</span>
+        <span begin="00:01:51.080" end="00:01:51.240">每</span>
+        <span begin="00:01:51.240" end="00:01:52.120">一</span>
+        <span begin="00:01:52.120" end="00:01:52.200">个</span>
+        <span begin="00:01:52.440" end="00:01:53.080">心</span>
+        <span begin="00:01:53.080" end="00:01:53.160">愿</span>
+      </p>
+      <p begin="00:01:53.380" end="00:01:56.100" ttm:agent="v1" itunes:key="L22">
+        <span begin="00:01:53.380" end="00:01:53.620">故</span>
+        <span begin="00:01:53.620" end="00:01:53.940">事</span>
+        <span begin="00:01:53.940" end="00:01:54.180">总</span>
+        <span begin="00:01:54.180" end="00:01:54.340">由</span>
+        <span begin="00:01:54.780" end="00:01:54.900">遗</span>
+        <span begin="00:01:54.900" end="00:01:55.300">憾</span>
+        <span begin="00:01:55.300" end="00:01:55.780">书</span>
+        <span begin="00:01:55.780" end="00:01:56.100">写</span>
+      </p>
+      <p begin="00:01:57.590" end="00:02:01.000" ttm:agent="v1" itunes:key="L23">
+        <span begin="00:01:57.590" end="00:01:57.750">我</span>
+        <span begin="00:01:58.070" end="00:01:58.230">的</span>
+        <span begin="00:01:58.230" end="00:01:58.710">痛</span>
+        <span begin="00:01:58.710" end="00:01:58.870">恨</span>
+        <span begin="00:01:59.270" end="00:01:59.510">我</span>
+        <span begin="00:01:59.510" end="00:01:59.580">的</span>
+        <span begin="00:01:59.580" end="00:02:00.710">留</span>
+        <span begin="00:02:00.710" end="00:02:01.000">恋</span>
+      </p>
+      <p begin="00:02:01.000" end="00:02:04.560" ttm:agent="v1" itunes:key="L24">
+        <span begin="00:02:01.000" end="00:02:01.320">秋</span>
+        <span begin="00:02:01.320" end="00:02:01.480">宵</span>
+        <span begin="00:02:01.480" end="00:02:01.550">暗</span>
+        <span begin="00:02:02.940" end="00:02:03.120">夕</span>
+        <span begin="00:02:03.590" end="00:02:03.920">阳</span>
+        <span begin="00:02:03.920" end="00:02:04.560">残</span>
+      </p>
+      <p begin="00:02:04.580" end="00:02:08.580" ttm:agent="v1" itunes:key="L25">
+        <span begin="00:02:04.580" end="00:02:04.820">群</span>
+        <span begin="00:02:05.190" end="00:02:05.380">鸦</span>
+        <span begin="00:02:05.380" end="00:02:05.620">回</span>
+        <span begin="00:02:05.620" end="00:02:06.100">巢</span>
+        <span begin="00:02:06.100" end="00:02:06.340">飞</span>
+        <span begin="00:02:06.340" end="00:02:06.820">过</span>
+        <span begin="00:02:06.820" end="00:02:07.060">天</span>
+        <span begin="00:02:07.060" end="00:02:07.380">边</span>
+        <span begin="00:02:07.380" end="00:02:07.540">两</span>
+        <span begin="00:02:07.820" end="00:02:08.020">两</span>
+        <span begin="00:02:08.020" end="00:02:08.180">三</span>
+        <span begin="00:02:08.180" end="00:02:08.580">三</span>
+      </p>
+      <p begin="00:02:08.740" end="00:02:12.180" ttm:agent="v1" itunes:key="L26">
+        <span begin="00:02:08.740" end="00:02:08.980">冬</span>
+        <span begin="00:02:08.980" end="00:02:09.140">晨</span>
+        <span begin="00:02:09.140" end="00:02:09.300">寒</span>
+        <span begin="00:02:09.300" end="00:02:09.370">炉</span>
+        <span begin="00:02:11.150" end="00:02:11.220">火</span>
+        <span begin="00:02:11.660" end="00:02:12.180">暖</span>
+      </p>
+      <p begin="00:02:12.230" end="00:02:16.310" ttm:agent="v1" itunes:key="L27">
+        <span begin="00:02:12.230" end="00:02:12.710">雪</span>
+        <span begin="00:02:12.710" end="00:02:13.030">花</span>
+        <span begin="00:02:13.030" end="00:02:13.270">冻</span>
+        <span begin="00:02:13.270" end="00:02:13.590">结</span>
+        <span begin="00:02:13.780" end="00:02:13.990">大</span>
+        <span begin="00:02:13.990" end="00:02:14.390">地</span>
+        <span begin="00:02:14.390" end="00:02:14.710">却</span>
+        <span begin="00:02:14.710" end="00:02:14.950">点</span>
+        <span begin="00:02:14.950" end="00:02:15.190">亮</span>
+        <span begin="00:02:15.440" end="00:02:15.510">了</span>
+        <span begin="00:02:15.510" end="00:02:15.830">世</span>
+        <span begin="00:02:15.830" end="00:02:16.310">间</span>
+      </p>
+      <p begin="00:02:17.370" end="00:02:20.880" ttm:agent="v1" itunes:key="L28">
+        <span begin="00:02:17.370" end="00:02:17.530">预</span>
+        <span begin="00:02:17.530" end="00:02:17.770">兆</span>
+        <span begin="00:02:17.770" end="00:02:17.930">和</span>
+        <span begin="00:02:17.930" end="00:02:18.330">星</span>
+        <span begin="00:02:18.330" end="00:02:18.490">光</span>
+        <span begin="00:02:18.490" end="00:02:18.730">编</span>
+        <span begin="00:02:18.730" end="00:02:19.130">织</span>
+        <span begin="00:02:19.130" end="00:02:19.450">成</span>
+        <span begin="00:02:19.450" end="00:02:19.690">了</span>
+        <span begin="00:02:19.690" end="00:02:19.930">夜</span>
+        <span begin="00:02:20.630" end="00:02:20.880">空</span>
+      </p>
+      <p begin="00:02:20.880" end="00:02:24.720" ttm:agent="v1" itunes:key="L29">
+        <span begin="00:02:20.880" end="00:02:20.950">温</span>
+        <span begin="00:02:21.360" end="00:02:21.600">柔</span>
+        <span begin="00:02:21.600" end="00:02:21.840">与</span>
+        <span begin="00:02:21.840" end="00:02:22.080">冷</span>
+        <span begin="00:02:22.080" end="00:02:22.240">漠</span>
+        <span begin="00:02:22.240" end="00:02:22.480">是</span>
+        <span begin="00:02:22.480" end="00:02:22.640">世</span>
+        <span begin="00:02:23.020" end="00:02:23.280">界</span>
+        <span begin="00:02:23.280" end="00:02:23.440">的</span>
+        <span begin="00:02:23.440" end="00:02:24.160">霓</span>
+        <span begin="00:02:24.160" end="00:02:24.720">虹</span>
+      </p>
+      <p begin="00:02:24.890" end="00:02:28.490" ttm:agent="v1" itunes:key="L30">
+        <span begin="00:02:24.890" end="00:02:25.130">曾</span>
+        <span begin="00:02:25.130" end="00:02:25.370">经</span>
+        <span begin="00:02:25.370" end="00:02:25.610">是</span>
+        <span begin="00:02:25.610" end="00:02:25.850">哭</span>
+        <span begin="00:02:25.850" end="00:02:26.010">着</span>
+        <span begin="00:02:26.170" end="00:02:26.330">被</span>
+        <span begin="00:02:26.330" end="00:02:26.490">抛</span>
+        <span begin="00:02:26.810" end="00:02:26.970">进</span>
+        <span begin="00:02:27.130" end="00:02:27.370">了</span>
+        <span begin="00:02:27.370" end="00:02:28.170">异</span>
+        <span begin="00:02:28.170" end="00:02:28.490">乡</span>
+      </p>
+      <p begin="00:02:28.760" end="00:02:30.340" ttm:agent="v1" itunes:key="L31">
+        <span begin="00:02:28.760" end="00:02:29.000">能</span>
+        <span begin="00:02:29.000" end="00:02:29.240">不</span>
+        <span begin="00:02:29.240" end="00:02:29.320">能</span>
+        <span begin="00:02:29.320" end="00:02:29.560">笑</span>
+        <span begin="00:02:29.710" end="00:02:29.800">着</span>
+        <span begin="00:02:30.200" end="00:02:30.270">远</span>
+        <span begin="00:02:30.270" end="00:02:30.340">航</span>
+      </p>
+      <p begin="00:02:31.110" end="00:02:34.070" ttm:agent="v1" itunes:key="L32">
+        <span begin="00:02:31.110" end="00:02:31.350">黑</span>
+        <span begin="00:02:31.350" end="00:02:31.670">夜</span>
+        <span begin="00:02:31.670" end="00:02:31.910">给</span>
+        <span begin="00:02:31.910" end="00:02:32.070">了</span>
+        <span begin="00:02:32.070" end="00:02:32.230">我</span>
+        <span begin="00:02:32.230" end="00:02:32.710">黑</span>
+        <span begin="00:02:32.710" end="00:02:32.870">色</span>
+        <span begin="00:02:33.310" end="00:02:33.590">的</span>
+        <span begin="00:02:33.590" end="00:02:33.910">眼</span>
+        <span begin="00:02:33.910" end="00:02:34.070">睛</span>
+      </p>
+      <p begin="00:02:34.890" end="00:02:38.330" ttm:agent="v1" itunes:key="L33">
+        <span begin="00:02:34.890" end="00:02:35.130">我</span>
+        <span begin="00:02:35.130" end="00:02:35.290">却</span>
+        <span begin="00:02:35.530" end="00:02:35.610">用</span>
+        <span begin="00:02:35.610" end="00:02:35.770">它</span>
+        <span begin="00:02:35.770" end="00:02:36.570">来</span>
+        <span begin="00:02:36.570" end="00:02:37.050">招</span>
+        <span begin="00:02:37.050" end="00:02:37.290">待</span>
+        <span begin="00:02:37.290" end="00:02:37.690">星</span>
+        <span begin="00:02:37.690" end="00:02:38.330">星</span>
+      </p>
+      <p begin="00:02:38.760" end="00:02:40.440" ttm:agent="v1" itunes:key="L34">
+        <span begin="00:02:38.760" end="00:02:39.000">最</span>
+        <span begin="00:02:39.000" end="00:02:39.240">耀</span>
+        <span begin="00:02:39.240" end="00:02:39.480">眼</span>
+        <span begin="00:02:39.480" end="00:02:39.720">的</span>
+        <span begin="00:02:39.720" end="00:02:39.880">光</span>
+        <span begin="00:02:39.880" end="00:02:40.440">芒</span>
+      </p>
+      <p begin="00:02:40.640" end="00:02:42.600" ttm:agent="v1" itunes:key="L35">
+        <span begin="00:02:40.640" end="00:02:40.800">不</span>
+        <span begin="00:02:40.800" end="00:02:40.960">是</span>
+        <span begin="00:02:41.120" end="00:02:41.440">太</span>
+        <span begin="00:02:41.440" end="00:02:41.510">阳</span>
+        <span begin="00:02:41.510" end="00:02:41.580">而</span>
+        <span begin="00:02:42.470" end="00:02:42.600">是</span>
+      </p>
+      <p begin="00:02:42.600" end="00:02:45.550" ttm:agent="v1" itunes:key="L36">
+        <span begin="00:02:42.600" end="00:02:42.680">灰</span>
+        <span begin="00:02:43.480" end="00:02:43.640">烬</span>
+        <span begin="00:02:43.980" end="00:02:44.200">中</span>
+        <span begin="00:02:44.200" end="00:02:44.360">重</span>
+        <span begin="00:02:44.360" end="00:02:44.760">生</span>
+        <span begin="00:02:44.760" end="00:02:44.840">的</span>
+        <span begin="00:02:44.840" end="00:02:45.480">希</span>
+        <span begin="00:02:45.480" end="00:02:45.550">望</span>
+      </p>
+      <p begin="00:02:46.370" end="00:02:49.890" ttm:agent="v1" itunes:key="L37">
+        <span begin="00:02:46.370" end="00:02:46.610">面</span>
+        <span begin="00:02:46.610" end="00:02:46.770">朝</span>
+        <span begin="00:02:46.770" end="00:02:47.090">向</span>
+        <span begin="00:02:47.090" end="00:02:47.330">大</span>
+        <span begin="00:02:47.330" end="00:02:47.570">海</span>
+        <span begin="00:02:47.570" end="00:02:47.970">有</span>
+        <span begin="00:02:47.970" end="00:02:48.130">春</span>
+        <span begin="00:02:48.480" end="00:02:48.770">暖</span>
+        <span begin="00:02:48.770" end="00:02:49.170">花</span>
+        <span begin="00:02:49.170" end="00:02:49.890">开</span>
+      </p>
+      <p begin="00:02:50.210" end="00:02:53.650" ttm:agent="v1" itunes:key="L38">
+        <span begin="00:02:50.210" end="00:02:50.290">但</span>
+        <span begin="00:02:50.290" end="00:02:50.610">是</span>
+        <span begin="00:02:50.610" end="00:02:50.770">幸</span>
+        <span begin="00:02:51.040" end="00:02:51.330">福</span>
+        <span begin="00:02:51.330" end="00:02:51.410">也</span>
+        <span begin="00:02:51.710" end="00:02:52.130">许</span>
+        <span begin="00:02:52.130" end="00:02:52.370">不</span>
+        <span begin="00:02:52.600" end="00:02:52.690">在</span>
+        <span begin="00:02:52.850" end="00:02:53.090">未</span>
+        <span begin="00:02:53.090" end="00:02:53.650">来</span>
+      </p>
+      <p begin="00:02:53.990" end="00:02:57.550" ttm:agent="v1" itunes:key="L39">
+        <span begin="00:02:53.990" end="00:02:54.470">不</span>
+        <span begin="00:02:54.470" end="00:02:54.550">在</span>
+        <span begin="00:02:54.980" end="00:02:55.270">过</span>
+        <span begin="00:02:55.270" end="00:02:55.670">往</span>
+        <span begin="00:02:55.930" end="00:02:56.270">不</span>
+        <span begin="00:02:56.270" end="00:02:56.670">在</span>
+        <span begin="00:02:56.670" end="00:02:56.990">远</span>
+        <span begin="00:02:57.230" end="00:02:57.550">方</span>
+      </p>
+      <p begin="00:02:57.640" end="00:03:01.400" ttm:agent="v1" itunes:key="L40">
+        <span begin="00:02:57.640" end="00:02:58.200">所</span>
+        <span begin="00:02:58.200" end="00:02:58.520">有</span>
+        <span begin="00:02:58.520" end="00:02:58.680">的</span>
+        <span begin="00:02:58.680" end="00:02:59.160">奇</span>
+        <span begin="00:02:59.160" end="00:02:59.480">迹</span>
+        <span begin="00:02:59.690" end="00:03:00.120">就</span>
+        <span begin="00:03:00.120" end="00:03:00.280">在</span>
+        <span begin="00:03:00.280" end="00:03:00.600">身</span>
+        <span begin="00:03:00.600" end="00:03:01.400">旁</span>
+      </p>
+      <p begin="00:03:01.610" end="00:03:04.570" ttm:agent="v1" itunes:key="L41">
+        <span begin="00:03:01.610" end="00:03:01.690">黑</span>
+        <span begin="00:03:01.850" end="00:03:01.920">夜</span>
+        <span begin="00:03:02.100" end="00:03:02.170">给</span>
+        <span begin="00:03:02.500" end="00:03:02.570">了</span>
+        <span begin="00:03:02.730" end="00:03:02.800">我</span>
+        <span begin="00:03:02.800" end="00:03:03.210">黑</span>
+        <span begin="00:03:03.210" end="00:03:03.370">色</span>
+        <span begin="00:03:03.790" end="00:03:04.090">的</span>
+        <span begin="00:03:04.090" end="00:03:04.410">眼</span>
+        <span begin="00:03:04.410" end="00:03:04.570">睛</span>
+      </p>
+      <p begin="00:03:05.410" end="00:03:08.850" ttm:agent="v1" itunes:key="L42">
+        <span begin="00:03:05.410" end="00:03:05.570">我</span>
+        <span begin="00:03:05.570" end="00:03:05.730">却</span>
+        <span begin="00:03:05.900" end="00:03:06.130">用</span>
+        <span begin="00:03:06.130" end="00:03:06.610">它</span>
+        <span begin="00:03:06.610" end="00:03:06.690">找</span>
+        <span begin="00:03:07.110" end="00:03:07.570">到</span>
+        <span begin="00:03:07.570" end="00:03:07.810">了</span>
+        <span begin="00:03:07.810" end="00:03:08.210">星</span>
+        <span begin="00:03:08.210" end="00:03:08.850">星</span>
+      </p>
+      <p begin="00:03:09.050" end="00:03:10.740" ttm:agent="v1" itunes:key="L43">
+        <span begin="00:03:09.050" end="00:03:09.290">手</span>
+        <span begin="00:03:09.450" end="00:03:09.520">握</span>
+        <span begin="00:03:09.680" end="00:03:09.770">住</span>
+        <span begin="00:03:09.980" end="00:03:10.170">的</span>
+        <span begin="00:03:10.170" end="00:03:10.330">光</span>
+        <span begin="00:03:10.330" end="00:03:10.740">芒</span>
+      </p>
+      <p begin="00:03:10.740" end="00:03:13.120" ttm:agent="v1" itunes:key="L44">
+        <span begin="00:03:10.740" end="00:03:10.810">不</span>
+        <span begin="00:03:11.380" end="00:03:11.540">用</span>
+        <span begin="00:03:11.540" end="00:03:11.700">祈</span>
+        <span begin="00:03:12.030" end="00:03:12.100">望</span>
+        <span begin="00:03:12.910" end="00:03:13.050">只</span>
+        <span begin="00:03:13.050" end="00:03:13.120">要</span>
+      </p>
+      <p begin="00:03:13.120" end="00:03:16.000" ttm:agent="v1" itunes:key="L45">
+        <span begin="00:03:13.120" end="00:03:13.190">向</span>
+        <span begin="00:03:13.970" end="00:03:14.080">这</span>
+        <span begin="00:03:14.490" end="00:03:14.560">个</span>
+        <span begin="00:03:14.560" end="00:03:14.800">世</span>
+        <span begin="00:03:14.940" end="00:03:15.120">界</span>
+        <span begin="00:03:15.120" end="00:03:15.280">敞</span>
+        <span begin="00:03:15.440" end="00:03:15.600">开</span>
+        <span begin="00:03:15.600" end="00:03:15.840">心</span>
+        <span begin="00:03:15.840" end="00:03:16.000">房</span>
+      </p>
+      <p begin="00:03:16.500" end="00:03:19.540" ttm:agent="v1" itunes:key="L46">
+        <span begin="00:03:16.500" end="00:03:16.980">和</span>
+        <span begin="00:03:17.300" end="00:03:17.370">云</span>
+        <span begin="00:03:17.370" end="00:03:17.540">朵</span>
+        <span begin="00:03:17.540" end="00:03:17.860">太</span>
+        <span begin="00:03:17.860" end="00:03:18.020">阳</span>
+        <span begin="00:03:18.020" end="00:03:18.420">挥</span>
+        <span begin="00:03:18.420" end="00:03:18.660">挥</span>
+        <span begin="00:03:18.900" end="00:03:19.220">手</span>
+        <span begin="00:03:19.220" end="00:03:19.540">sayhi</span>
+      </p>
+    </div>
+    <div begin="00:03:24.370" end="00:03:27.970">
+      <p begin="00:03:24.370" end="00:03:27.970" ttm:agent="v1" itunes:key="L47">
+        <span begin="00:03:24.370" end="00:03:24.690">从</span>
+        <span begin="00:03:24.690" end="00:03:24.930">今</span>
+        <span begin="00:03:24.930" end="00:03:25.170">天</span>
+        <span begin="00:03:25.170" end="00:03:25.330">开</span>
+        <span begin="00:03:25.330" end="00:03:25.570">始</span>
+        <span begin="00:03:25.570" end="00:03:25.970">重</span>
+        <span begin="00:03:25.970" end="00:03:26.610">新</span>
+        <span begin="00:03:26.610" end="00:03:26.850">再</span>
+        <span begin="00:03:26.850" end="00:03:27.250">出</span>
+        <span begin="00:03:27.250" end="00:03:27.970">发</span>
+      </p>
+    </div>
+  </body>
+</tt>
