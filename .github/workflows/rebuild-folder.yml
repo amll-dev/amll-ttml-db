@@ -43,8 +43,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: 通知amllhub-beta同步
+      - name: 通知 amllhub-beta 同步
+        env:
+          SYNC_TRIGGER_TOKEN: ${{ secrets.SYNC_TRIGGER_TOKEN }}
         run: |
-          curl -X POST https://api.beta.amllhub.bikonoo.com/api/v1/sync \
-          -H 'Content-Type: application/json' \
-          -d '{"from":"github-actions"}'
+          if [ -z "$SYNC_TRIGGER_TOKEN" ]; then
+            echo "缺少 SYNC_TRIGGER_TOKEN" >&2
+            exit 1
+          fi
+          curl -fsS -X POST https://api.beta.amllhub.bikonoo.com/api/v1/sync \
+            -H "X-Sync-Token: $SYNC_TRIGGER_TOKEN" \
+            -H "X-Triggered-By: github_action" \
+            -H "Content-Type: application/json" \
+            -d '{"from":"github-actions"}'
