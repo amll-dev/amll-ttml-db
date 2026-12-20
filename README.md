@@ -297,6 +297,13 @@ Lyrimuse 是 macOS 上的桌面歌词软件，内置本仓库作为歌词源之�
 - 对唱歌词会按 TTML 中标注的演唱者分开显示，和声单独一行显示在主句下面。
 - 免费开源（GPL-3.0），支持 macOS 14 及以上。
 
+## Lyriplume
+
+Lyriplume（歌羽）是 Windows 上的 Apple Music 桌面歌词软件（非官方），内置本仓库作为歌词源之一，跟随 Microsoft Store 版 Apple Music 播放，按歌名、歌手和版本在本地的歌曲目录中匹配，以逐词效果显示在桌面悬浮歌词中。[前往了解](https://github.com/matsuokajuri/Lyriplume)
+
+- 对唱时两位演唱者的歌词分上下两行同时显示，和声与主句显示在同一行，一样逐词跟随。
+- 免费开源（MIT），支持 Windows 10（2004 及以上）和 Windows 11。
+
 ## 接入到其他项目
 
 > [!TIP]
