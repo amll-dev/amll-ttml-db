@@ -7,6 +7,8 @@
 **—— AMLL 生态作品 ——**
 
 [AMLL TTML DB 逐词歌词仓库](https://github.com/amll-dev/amll-ttml-db)
+/
+[AMLL Hub](https://github.com/amll-dev/amllhub)
 
 [AMLL TTML Tool 逐词歌词编辑器](https://github.com/amll-dev/amll-ttml-tool)
 /
@@ -64,11 +66,9 @@
 >
 > 由于历史原因，2024 年之前的投稿可能会出现一些不完全符合当前标准的内容，敬请谅解！如果你对这些内容有疑虑但有额外精力，可以考虑投稿进行修正，我们将优先处理！
 
-### 在 AMLL TTML 歌词站中检索是否有已提交歌词 (推荐)
+### 在 AMLL Hub 中检索是否有已提交歌词 (推荐)
 
-请访问 AMLL TTML 歌词站的[搜索界面](https://amlldb.bikonoo.com/search.html)，输入您要提交歌词的歌曲名称并点击 <kbd>搜索</kbd> 按钮，如无任何结果，则该歌曲暂无 TTML 歌词，欢迎您的提交。
-
-> 感谢 [@cybaka520](https://github.com/cybaka520) 建立的歌词站！
+请访问 [AMLL Hub](https://amllhub.bikonoo.com/)，输入您要提交歌词的歌曲名称并点击 <kbd>搜索</kbd> 按钮，如无任何结果，则该歌曲暂无 TTML 歌词，欢迎您的提交。
 
 ### 在此仓库中检索是否有已提交歌词
 
@@ -96,7 +96,7 @@
 
 请访问本仓库的 [Issues](https://github.com/amll-dev/amll-ttml-db/issues)  栏目，搜索您要提交歌词的歌曲名称，如无 **Open 状态的、有「歌词制作占位」标签**的 Issue，则该歌曲的歌词提交工作尚未被接手，欢迎您的提交。
 
-您也可以访问 [AMLL TTML 歌词站](https://amlldb.bikonoo.com/) 检索。
+您也可以访问 [AMLL Hub](https://amllhub.bikonoo.com/) 搜索您要提交歌词的歌曲名称并点击社区类型检索。
 
 ## 2. 制作歌词
 
@@ -158,18 +158,18 @@
 
 ## 3. 提交歌词
 
-- 我们推荐通过 [创建「提交/补正歌词」Issue](https://github.com/amll-dev/amll-ttml-db/issues/new?template=submit-lyric.yml) 的方式提交歌词，您可以在该页面查看详细的提交流程；
+- 我们推荐通过 [创建「提交/补正歌词」Issue](https://github.com/amll-dev/amll-ttml-db/issues/new?template=submit-lyric.yml) 或在 AMLL Hub 的 [创作中心](https://amllhub.bikonoo.com/creator) 投稿的方式提交歌词，您可以在该页面查看详细的提交流程；
+
+- 在 AMLL Hub 投稿时需要您注册并登录，投稿歌词时网站会自动识别歌词元数据并填充投稿标题、语言及标签，直接提交即可。
 
 - 您也可以通过手动提交 Pull Request 来提交歌词，这需要您确保您的 TTML 歌词文件 **格式正确**，并仿照本仓库内 Bot 所提交的 Pull Request 进行编写；
    > 此方法可以避免 Bot 在歌词提交时进行的 `重排元数据` `依据时间轴重排歌词行顺序` 等格式化行为，但请您务必确保所提交的 TTML 歌词文件 及 Pull Request **格式完全正确**。
 
-- 您还可以在 AMLL TTML 歌词站的 [创作中心](https://amlldb.bikonoo.com/manage.html) 提交歌词。在歌词站上传歌词需要您注册并登录，点击 <kbd>投稿</kbd> 并上传 TTML 歌词文件，通常情况下网站会自动识别歌词元数据并填充投稿标题，直接提交即可。
-   > 目前歌词站的审核人员较少，若您想要快速审核，请优先考虑在 GitHub 提交歌词。
-
 > 如果您的歌曲在网易云音乐无可用版本，您可以自行上传歌曲文件。
  > - 在 Issue 中，您可以在 备注 处填写歌曲文件下载链接；
  > - 在 Pull Request 中，您可以在 Body 中的 `备注` / Comment 处填写歌曲文件下载链接；
- > - 在 AMLL TTML 歌词站 创作中心 中，您可以点击 <kbd>内容管理</kbd>，找到并点击进入您想要上传歌曲文件的歌词，再点击 <kbd>上传音频</kbd> 即可上传歌曲文件。
+ > - 在 AMLL Hub 创作中心 中，您可以点击 <kbd>歌词管理</kbd>，找到并点击进入您想要上传歌曲文件的歌词，再点击 <kbd>上传音频</kbd> 即可上传歌曲文件。
+ > - 在 AMLL Hub 中，当歌曲在网易云音乐及QQ音乐均无可用版本时才需要自行上传歌曲文件
 
 ## 4. 等待审核
 
@@ -264,15 +264,18 @@ Apple Music-like Lyrics for BetterNCM 已内置本仓库歌词源，无需手动
 61ba6770-f02f-11ef-a3ae-5396943709e6|AMLL%20TTML%20%E9%80%90%E8%AF%8D%E6%AD%8C%E8%AF%8D%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%88stevexmh.net%20%E9%95%9C%E5%83%8F%EF%BC%89||ttml|https://amll-ttml-db.stevexmh.net/ncm/[NCM_ID]
 ```
 
-### 社区镜像源
-
-您也可以尝试由社区提供的镜像源，具体使用方法请自行在站内查阅，感谢 [@HelloZGY](https://github.com/cybaka520), [@Luorix](https://github.com/LuorixDev) 与 [@Burial0268](https://github.com/Burial0268) ！
-
-[AMLL TTML DB 镜像站](https://amlldb.bikonoo.com/mirror.html) By [@HelloZGY](https://github.com/cybaka520)
+AMLL Hub
 
 ```text
-19cf30a0-6206-11f0-b2b3-0d580aff0f69|%E9%95%9C%E5%83%8F%E7%AB%99||ttml|https://amlldb.bikonoo.com/ncm-lyrics/[NCM_ID].ttml
+19cf30a0-6206-11f0-b2b3-0d580aff0f69|%E9%95%9C%E5%83%8F%E7%AB%99||ttml|https://api.amllhub.bikonoo.com/api/v1/lyrics/ncm-lyrics/[NCM_ID].ttml
 ```
+更多获取及搜索方式请前往 [歌词接口文档](https://amllhub.bikonoo.com/docs/api-native) 或 [曲库与歌词文档](https://amllhub.bikonoo.com/docs/api-hub-library)中查看
+
+
+### 社区镜像源
+
+您也可以尝试由社区提供的镜像源，具体使用方法请自行在站内查阅，感谢 [@Luorix](https://github.com/LuorixDev) 与 [@Burial0268](https://github.com/Burial0268) ！
+
 
 [AMLL-TTML-DB 自动镜像站](https://amll.mirror.dimeta.top/) By [@Luorix](https://github.com/LuorixDev)
 
