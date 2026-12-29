@@ -327,6 +327,19 @@ Lyrimuse 是 macOS 上的桌面歌词软件，内置本仓库作为歌词源之�
 
 > `https://raw.githubusercontent.com/amll-dev/amll-ttml-db/refs/heads/main/[对应平台歌词文件夹]/[音乐ID].[后缀名]`
 
+以网易云音乐为例，将下表中的 `{id}` 替换为歌曲 ID，即可从 GitHub Raw 或以下镜像源获取 TTML 歌词：
+
+| 提供者 | 网易云音乐 TTML 歌词直链 |
+| --- | --- |
+| GitHub Raw | `https://raw.githubusercontent.com/amll-dev/amll-ttml-db/refs/heads/main/ncm-lyrics/{id}.ttml` |
+| AMLL Hub | `https://api.amllhub.bikonoo.com/api/v1/lyrics/ncm-lyrics/{id}.ttml` |
+| Dimeta | `https://amll.mirror.dimeta.top/api/db/ncm-lyrics/{id}.ttml` |
+| SteveXMH | `https://amll-ttml-db.stevexmh.net/ncm/{id}` |
+| GDBA | `https://amll-ttml-db.gbclstudio.cn/ncm-lyrics/{id}.ttml` |
+
+> [!TIP]
+> 建议您在项目中配置多个镜像源，当某个源超时或暂时不可用时，自动尝试其他源，以避免单点故障。
+
 如果需要检索从建立数据库开始至今所有的歌词文件，可以访问 [raw-lyrics/](./raw-lyrics/) 文件夹，内部的文件以 `[提交 UNIX 时间戳]-[提交者 Github ID]-[8 位随机 ID].ttml` 命名。或者通过 [metadata/](./metadata) 文件夹中的 [`raw-lyrics-index.jsonl`](https://github.com/amll-dev/amll-ttml-db/raw/refs/heads/main/metadata/raw-lyrics-index.jsonl) 进行检索，里面包含了所有歌词文件的元数据，并且从上到下按照从旧到新的顺序依次列出。
 
 同时，在每个平台文件夹下，还有一个存有基本信息的 `index.jsonl` 逐行存储了该平台下所属的所有歌词基本信息，以原始歌词文件顺序排列，也列出了所有历史歌词信息。
