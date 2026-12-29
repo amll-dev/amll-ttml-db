@@ -331,13 +331,15 @@ Lyrimuse 是 macOS 上的桌面歌词软件，内置本仓库作为歌词源之�
 
 | 提供者 | 网易云音乐 TTML 歌词直链 |
 | --- | --- |
-| GitHub Raw | `https://raw.githubusercontent.com/amll-dev/amll-ttml-db/refs/heads/main/ncm-lyrics/{id}.ttml` |
-| AMLL Hub | `https://api.amllhub.bikonoo.com/api/v1/lyrics/ncm-lyrics/{id}.ttml` |
-| Dimeta | `https://amll.mirror.dimeta.top/api/db/ncm-lyrics/{id}.ttml` |
-| SteveXMH | `https://amll-ttml-db.stevexmh.net/ncm/{id}` |
-| GDBA | `https://amll-ttml-db.gbclstudio.cn/ncm-lyrics/{id}.ttml` |
+| [GitHub Raw](https://github.com/amll-dev/amll-ttml-db)（[@amll-dev](https://github.com/amll-dev)） | `https://raw.githubusercontent.com/amll-dev/amll-ttml-db/refs/heads/main/ncm-lyrics/{id}.ttml` |
+| [AMLL Hub](https://amllhub.bikonoo.com/)（[@cybaka520](https://github.com/cybaka520) 等） | `https://api.amllhub.bikonoo.com/api/v1/lyrics/ncm-lyrics/{id}.ttml` |
+| [Dimeta](https://amll.mirror.dimeta.top/)（[@Luorix](https://github.com/LuorixDev)） | `https://amll.mirror.dimeta.top/api/db/ncm-lyrics/{id}.ttml` |
+| [SteveXMH](https://amll-ttml-db.stevexmh.net/)（[@Steve-xmh](https://github.com/Steve-xmh)） | `https://amll-ttml-db.stevexmh.net/ncm/{id}` |
+| [GDBA](https://amll-ttml-db.gbclstudio.cn/)（[@Burial0268](https://github.com/Burial0268)） | `https://amll-ttml-db.gbclstudio.cn/ncm-lyrics/{id}.ttml` |
 
 > [!TIP]
+> 以上镜像源的排列顺序不代表推荐优先级，请根据实际网络环境选择合适的镜像源。
+>
 > 建议您在项目中配置多个镜像源，当某个源超时或暂时不可用时，自动尝试其他源，以避免单点故障。
 
 如果需要检索从建立数据库开始至今所有的歌词文件，可以访问 [raw-lyrics/](./raw-lyrics/) 文件夹，内部的文件以 `[提交 UNIX 时间戳]-[提交者 Github ID]-[8 位随机 ID].ttml` 命名。或者通过 [metadata/](./metadata) 文件夹中的 [`raw-lyrics-index.jsonl`](https://github.com/amll-dev/amll-ttml-db/raw/refs/heads/main/metadata/raw-lyrics-index.jsonl) 进行检索，里面包含了所有歌词文件的元数据，并且从上到下按照从旧到新的顺序依次列出。
